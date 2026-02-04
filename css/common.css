@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  margin: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa;
+  color: #212121;
+  line-height: 1.5;
+}
+
+#categories{
+  display: flex;
+  flex-direction: column;
+  width: 440px;
+  height: 888px;
+
+  
+}
+
+.item{
+  
+  gap: 24px;
+  background-color: #f6f6fe;
+  margin-bottom: 24px;
+  border-radius: 16px;
+}
+
+.item ul li{
+  font-size: 16px;
+  border: 1px solid gray;
+border-radius: 8px;
+padding: 8px;
+margin-bottom: 8px;
+}
+
+.gallery{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 48px 24px;
+}
+
+.item-gallery{
+  flex-basis: calc((100% - 48px) / 3);
+  height: 300px;
+ 
+}
+
+.img-gallery{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-form, label{
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label:last-of-type{
+  margin-bottom: 16px;
+}
+
+.login-form button{
+  align-self: start;
+  color: #f6f6fe;
+  background-color: #4e75ff;
+  border: none;
+  border-radius: 4px;
+}
+
+.widget{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 345px;
+  height: 280px;
+  text-align: center;
+ border-radius: 4px;
+  box-shadow: 0.5px 0.5px 4px gray;
+  
+}
+
+.change-color{
+  align-self: center;
+  color: #f6f6fe;
+  background-color: #4e75ff;
+  border: none;
+  border-radius: 4px;
+}
